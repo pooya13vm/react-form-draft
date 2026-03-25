@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Persist and restore React form drafts with safe local storage defaults and first-class React Hook Form support.",
   "license": "MIT",
-  "author": "Pooya",
+  "author": "Pooya Vaghef",
   "type": "module",
   "sideEffects": false,
   "files": [
@@ -32,6 +32,14 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pooya13vm/react-form-draft.git"
+  },
+  "homepage": "https://github.com/pooya13vm/react-form-draft#readme",
+  "bugs": {
+    "url": "https://github.com/pooya13vm/react-form-draft/issues"
   },
   "keywords": [
     "react",
