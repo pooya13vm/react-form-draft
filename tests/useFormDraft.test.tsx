@@ -194,7 +194,7 @@ describe('useFormDraft', () => {
     expect(result.current.draft.hasDraft).toBe(true);
 
     await act(async () => {
-      await result.current.form.handleSubmit(async () => undefined)();
+      await result.current.form.handleSubmit(() => undefined)();
     });
 
     expect(result.current.draft.status).toBe('cleared');
@@ -374,7 +374,7 @@ describe('useFormDraft', () => {
     vi.useRealTimers();
   });
 
-  it('ignores version mismatches', async () => {
+  it('ignores version mismatches', () => {
     const storage = createMemoryStorageAdapter({
       'draft:profile': JSON.stringify({
         version: 'v1',
