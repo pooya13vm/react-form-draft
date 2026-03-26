@@ -336,3 +336,7 @@ Planned post-MVP work:
 ## License
 
 MIT
+
+## Maintainer Notes
+
+Release and trusted publishing setup is documented in [`RELEASING.md`](./RELEASING.md). Security and publish-model notes are in [`SECURITY.md`](./SECURITY.md).

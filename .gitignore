@@ -3,4 +3,5 @@ dist
 coverage
 .DS_Store
 *.tsbuildinfo
+*.tgz
 react-form-draft-0.1.0.tgz

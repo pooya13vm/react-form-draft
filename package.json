@@ -1,6 +1,6 @@
 {
   "name": "react-form-draft",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Persist and restore React form drafts with safe local storage defaults and first-class React Hook Form support.",
   "license": "MIT",
   "author": "Pooya Vaghef",
@@ -24,6 +24,10 @@
   },
   "engines": {
     "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
   },
   "scripts": {
     "build": "tsup",
